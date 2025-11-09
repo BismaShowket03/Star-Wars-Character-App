@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Star Wars Character App
 
 A responsive web application that displays Star Wars characters using the Star Wars API (SWAPI). Built with React, TypeScript, and Tailwind CSS.
@@ -231,3 +232,7 @@ This project is a take-home assignment and is for evaluation purposes only.
 - Add animations and transitions
 - Implement virtual scrolling for large character lists
 - Add export functionality (CSV, JSON)
+=======
+# Star-Wars-Character-App
+Star Wars Character App
+>>>>>>> 2cd7e72691a9e6679a0105a2662105171ef9ee3f
